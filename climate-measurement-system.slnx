@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Modules/">
+    <Project Path="Modules/InsideHumidityModule/InsideHumidityModule.csproj" />
+    <Project Path="Modules/InsideTemperatureModule/InsideTemperatureModule.csproj" />
+    <Project Path="Modules/OutsideTemperatureModule/OutsideTemperatureModule.csproj" />
+  </Folder>
+  <Project Path="ClimateMeasurementSystem.Api/ClimateMeasurementSystem.Api.csproj" />
+</Solution>
